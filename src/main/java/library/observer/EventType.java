@@ -1,0 +1,3 @@
+package library.observer;
+
+public enum EventType { BORROWED, RETURNED, RESERVED, CANCELLED, READY_FOR_PICKUP, OVERDUE, PAYMENT, CORRECTION }
