@@ -2,9 +2,16 @@
 
 A Java console application for the Advanced Software Design course project.
 
+## Repository
+https://github.com/jebrilabed/library-management-system-asd
+
+## Windows scripts
+`compile.bat` compiles the sources into the `out` folder, and `run.bat` starts the application (it compiles first if `out` is missing).
+`test.bat` runs the 14 tests with Maven, or with a `junit-platform-console-standalone` jar placed in the project folder if Maven is not installed.
+
 ## Requirements
 - JDK 17 or newer
-- Maven 3.8 or newer (only needed for the tests and the jar)
+- Maven 3.9 or newer (only needed for the tests and the jar)
 
 ## Build, test and run
     mvn package
